@@ -1,0 +1,76 @@
+# Heavy raw PDF downloads (501 MB) - accessible on-demand via registry.json URLs
+downloads/
+
+# Extracted text cache
+.text_cache/
+
+# SQLite temporary journals and WAL
+*.db-shm
+*.db-wal
+*.db-journal
+legal_memory.db*
+*.sqlite3
+
+# Release archives
+dist/
+*.tar.gz
+*.zip
+
+# Scratch directory
+scratch/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+env/
+venv/
+
+# Logs & PIDs
+*.log
+*.pid
+.watcher_daemon.pid
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Security & Secrets Protection
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+*credentials*.json
+*.pem
+*.key
+
+# Confidential / Personal Case Files & Dossiers (Never Push)
+ADVISED/
+Audio recordings/
+Email eml files/
+*individual NDA/
+PRESENTATION/
+HANDOFF.md
+OKF.md
+PROMPT_HISTORY.md
+Web links of all the legal research.md
+
+# Personal Google Drive upload scripts, manifests & logs
+upload_to_gdrive.mjs
+gdrive_upload_manifest.json
+upload_progress.log
+
+# Case-specific local utility scripts
+scripts/audit_transcript_integrity.py
+scripts/generate_case_presentation.py
+scripts/retranscribe_june13.py
+scripts/transcribe_all_meetings.py
+
+# Large third-party tool binaries (>100MB GitHub limit) & build/runtime artifacts
+tools/
+watcher_daemon/target/
+checks_log.jsonl

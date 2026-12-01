@@ -1,0 +1,25 @@
+[Unit]
+Description=Antigravity Indian Legal Advisor & Compliance Specialist Discord Bot
+After=network.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=legalbot
+Group=legalbot
+WorkingDirectory=/opt/legal_agent
+EnvironmentFile=/opt/legal_agent/.env
+ExecStart=/opt/legal_agent/.venv/bin/python bot.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=legal-bot
+
+# Linux Security Hardening
+ProtectSystem=full
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

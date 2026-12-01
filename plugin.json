@@ -1,0 +1,17 @@
+{
+  "name": "indian-legal-agent",
+  "version": "1.0.0",
+  "description": "Indian Legal Expert Advisor covering 101 Central & Kerala statutes across 26,897 sections with active SRO reconciliation, executive legal opinion memos, and statutory contract drafting.",
+  "author": "Antigravity Legal Engineering",
+  "license": "MIT",
+  "homepage": "https://github.com/Bdevvv/legal-expert-agent",
+  "keywords": [
+    "legal",
+    "india",
+    "kerala",
+    "labour-laws",
+    "compliance",
+    "contracts",
+    "antigravity"
+  ]
+}
